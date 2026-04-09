@@ -1,0 +1,247 @@
+:root {
+  --background: rgb(3, 3, 54);
+  --secondario-backgraund-color: rgba(54, 8, 8, 0.288);
+  --button-backgraund: rgb(71, 138, 234);
+  --text-color: gray;
+  --text-secondary-color: rgb(158, 157, 180);
+  --text-hover-secondary-color: rgb(38, 166, 235);
+  --text-accent-color: rgb(210, 151, 43);
+  --white-color: white;
+  }
+  
+  
+  /* .container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 16px;
+}
+
+@media (min-width: 375px) {
+  .container {
+    padding: 0 24px;
+  }
+} */
+section {
+    padding:0 12px ;
+}
+
+
+
+
+
+
+/* .container {
+    width: ;
+} */
+body {
+  font-family: "DM Sans", sans-serif;
+  font-weight: 400;
+  color: var(--text-color);
+  font-size: 14px;
+  overflow-x: hidden;
+}
+
+h1 {
+  font-family: "Playfair Display", serif;
+  font-weight: 600;
+  font-size: 32px;
+  color: var(--white-color);
+margin-bottom: 0;
+}
+h2 {
+  font-family: "Playfair Display", serif;
+  font-weight: 600;
+  font-size: 22px;
+  color: var(--background);
+}
+
+.title-text {
+  color: var(--text-accent-color);
+  font-size: 32px;
+   margin: 0;
+}
+a {
+  text-decoration: none;
+}
+ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+ul a,
+.articoli a {
+  color: var(--text-secondary-color);
+}
+.logo {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  align-items: center;
+  color: var(--white-color);
+}
+.logo-img {
+  text-align: center;
+  width: 20px;
+  height: 20px;
+  padding: 4px;
+  background-color: var(--button-backgraund);
+  border-radius: 6px;
+}
+nav {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  border-bottom: 1px solid var(--text-color);
+  font-size: 9px;
+}
+
+nav ul {
+  list-style: none;
+  color: var(--text-secondary-color);
+  display: flex;
+  justify-content: space-between;
+
+  align-items: center;
+  flex: 1;
+  margin: 0;
+  padding: 0;
+}
+
+nav,
+.hero {
+  background-color: var(--background);
+  text-align: center;
+  font-size: 10px;
+}
+.nav {
+padding: 30px 10px;
+}
+.hero {
+  padding: 50px 10px;
+}
+.btn-wrap {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+.btn-scopri, .btn-nstr-dest {
+    padding: 10px;
+    border-radius: 6px;
+   } 
+   .btn-scopri a{
+ color: var(--white-color);
+   } 
+   .btn-nstr-dest a{
+ color: var(--text-accent-color);
+   } 
+
+.articoli-title {
+  display: flex;
+  text-align: center;
+  justify-content: space-between;
+}
+ .btn-nstr-dest {
+    background-color: transparent;
+    border: 1px solid var(--text-accent-color);
+ }
+
+button {
+  background-color: var(--button-backgraund);
+  padding: 0px 8px;
+  border-radius: 8px;
+}
+.iscriviti-btn a {
+  color: var(--white-color);
+  margin: 0;
+}
+
+.btn-esplora {
+  font-size: 12px;
+  color: var(--text-accent-color);
+  background-color: var(--secondario-backgraund-color);
+}
+.card-img {
+  width: 260px;
+  height: 90px;
+  border: 1px solid gray;
+  border-top-left-radius: 8px;
+  border-top-right-radius: 8px;
+  padding: 20px;
+  background-color: var(--background);
+}
+
+.card {
+  width: 300px;
+  border: 1px solid var(--text-color);
+  border-radius: 16px;
+  box-shadow: 2px 2px 2px var(--text-color);
+}
+
+.card-foto {
+  font-size: 50px;
+  text-align: center;
+}
+.card-text {
+  display: flex;
+  text-align: start;
+  flex-direction: column;
+  padding: 20px;
+}
+
+.btn-destination {
+  background-color: var(--background);
+  padding-block: 2px;
+  border-radius: 8px;
+  text-align: center;
+  color: var(--text-color);
+}
+.btn-destination a {
+  color: var(--text-color);
+  padding: 0;
+  margin: 0;
+}
+
+.categorie {
+  border: 1px solid var(--text-color);
+  padding: 2px;
+  min-width: 10px;
+}
+
+
+footer {
+    background-color: var(--background);
+    display: flex;
+    flex-direction: column;
+    padding: 0 12px;
+    align-items: flex-start;
+
+}
+.quadretti-wrap {
+    display: flex;
+    gap: 10px;
+}
+
+.quadretti{
+    background-color: transparent;
+    border: 1px solid var(--text-color);
+    border-radius: 6px;
+    padding: 12px;
+    
+}
+.quadretti p {
+    margin: 0;
+}
+
+footer li {
+    font-size: 10px;
+    margin: 10px;
+}
+h5 {
+    margin: 10px;
+    color: var(--white-color);
+}
+/* .logo-footer {
+    display: flex;
+    flex-direction: column;
+} */

@@ -1,0 +1,217 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <link rel="icon" type="image/svg+xml" href="./img/favicon.svg" />
+
+    <title>Blog che racconta dei viaggi che ispirano</title>
+
+    <meta
+      name="description"
+      content="Blog che racconta dei viaggi che ispiran"
+    />
+    <meta name="robots" content="index, follow" />
+    <meta name="author" content="Ievgeniia Rychkova" />
+
+    <meta property="og:title" content="Il mio Blog" />
+    <meta property="og:description" content="" />
+    <meta property="og:type" content="website" />
+
+    <link rel="icon" href="./assets/img/logo.jpg" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;1,400&family=DM+Sans:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/normalize/8.0.1/normalize.min.css"
+    />
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+
+    <link rel="stylesheet" href="./main.css" />
+  </head>
+
+  <body>
+    <div class="container">
+      <header>
+        <nav>
+          <div class="logo">
+            <div class="logo-img">
+              <i class="fa-solid fa-plane"></i>
+            </div>
+            <p>Wanderlust</p>
+          </div>
+
+          <ul>
+            <li>Home</li>
+            <li>Destinazioni</li>
+            <li>Articoli</li>
+            <li>Chi siamo</li>
+          </ul>
+          <button type="button" class="iscriviti-btn">
+            <a href="#form">Iscriviti</a>
+          </button>
+        </nav>
+      </header>
+
+      <main>
+        <section class="hero">
+          <button type="button" class="btn-esplora">
+            <a href="#destinazioni">Esplora il mondo</a>
+          </button>
+
+          <h1>Storie di viaggio</h1>
+          <p class="title-text"><em>che ispirano</em></p>
+          <p>
+            itinerari, consigli pratici e destinazioni da scoprire - scritti da
+            chi ha davvero fatto le valige.
+          </p>
+          <div class="btn-wrap">
+            <button type="button" class="btn-scopri">
+              <a href="#articoli">Scopri gli articoli</a>
+            </button>
+
+            <button type="button" class="btn-nstr-dest">
+              <a href="#destinazioni">Le nostre destinazioni</a>
+            </button>
+          </div>
+        </section>
+
+        <section class="destinazioni" id="destinazioni" class="container">
+          <div class="articoli-title">
+            <h2>Articoli in evidenza</h2>
+            <a href="">Vedi tutti ➡</a>
+          </div>
+          <article class="card">
+            <div class="card-img">
+              <div class="card-foto">🎍</div>
+            </div>
+            <div class="card-text">
+              <div class="btn-destination"><a href="#articoli">ASIA</a></div>
+              <h4>10 giorni in Giappone:Tokyo, Kyoto e Osaka</h4>
+              <p>
+                Un itinerario bilanciato tra tradizione e modernita, con
+                consigli su trasporti, budget e i posti da non perdere.
+              </p>
+              <hr />
+              <p>12 mar 2025 • 8 min di lettura</p>
+            </div>
+          </article>
+        </section>
+
+        <section class="articoli" id="articoli" class="container">
+          <h2>Articoli correlati</h2>
+
+          <div class="articolo-wrap">
+            <div class="art-img">🎍</div>
+            <div class="art-text">
+              <h4>Cosa vedere a Kyotoin 3 giorni</h4>
+              <p>18 mar 2025</p>
+            </div>
+            <hr>
+          </div>
+           <div class="articolo-wrap">
+            <div class="art-img">🎍</div>
+            <div class="art-text">
+              <h4>Cosa vedere a Kyotoin 3 giorni</h4>
+              <p>18 mar 2025</p>
+            </div>
+          </div>
+          <hr>
+           <div class="articolo-wrap">
+            <div class="art-img">🎍</div>
+            <div class="art-text">
+              <h4>Cosa vedere a Kyotoin 3 giorni</h4>
+              <p>18 mar 2025</p>
+            </div>
+          </div>
+          <hr>
+           <div class="articolo-wrap">
+            <div class="art-img">🎍</div>
+            <div class="art-text">
+              <h4>Cosa vedere a Kyotoin 3 giorni</h4>
+              <p>18 mar 2025</p>
+            </div>
+          </div>
+        </section>
+
+        <section class="articoli" id="articoli" class="container">
+          <h2>Categorie</h2>
+          <div class="categorie-wrap">
+            <div class="categorie">Asia</div>
+            <div class="categorie">Europa</div>
+            <div class="categorie">America</div>
+            <div class="categorie">Africa</div>
+            <div class="categorie">Oceania</div>
+            <div class="categorie">Medio Oriente</div>
+            <div class="categorie">Viaggi Budget</div>
+            <div class="categorie">Lusso</div>
+            <div class="categorie">Trekking</div>
+            <div class="categorie">Road Trip</div>
+          </div>
+           <div class="form-wrap">
+          <i class="fa-solid fa-envelope"></i>
+          <h2>Resta aggiornato</h2>
+          <p>
+            Nuovi itinerari e consigli di viaggo ogni settimana nella tua inbox.
+          </p>
+          <p>Niente spam, promesso.</p>
+          <form class="subscribe-form">
+            <input type="email" placeholder="La tua email" required />
+            <button type="submit">Iscriviti</button>
+          </form>
+        </div>
+        </section>
+      </main>
+
+      <footer>
+        <div class="logo">
+            <div class="logo-img">
+              <i class="fa-solid fa-plane"></i>
+            </div>
+            <p>Wanderlust</p>
+            </div>
+            <p>Blog di viaggi indipendenti. Itinerari autentici, consigli pratici e storie vere dal mondo.</p>
+         
+      <div class="quadretti-wrap">
+        <div class="quadretti"><p>Ig</p></div>
+         <div class="quadretti"><p>Yt</p></div>
+          <div class="quadretti"><p>Pt</p></div>
+      </div>
+      <h5>ESPLORA</h5>
+      <ul>
+        <li><a href="#">Destinazioni</a></li>
+       <li><a href="#">Tutti gli articoli</a></li>
+       <li><a href="#">Fotografie</a></li>
+       <li><a href="#">Mappe interattive</a></li>
+      </ul>
+
+      <h5>INFO</h5>
+       <ul>
+        <li><a href="#">Chi siamo</a></li>
+       <li><a href="#">Collabora con noi</a></li>
+       <li><a href="#">Contatti</a></li>
+       <li><a href="#">Press kit</a></li>
+      </ul>
+
+      <h5>CONTATTI</h5>
+       <ul>
+        <li><a href="#">ciao@wanderlust.it</a></li>
+       <li><a href="#">Newsletter</a></li>
+       <li><a href="#">Segnala un posto</a></li>
+      </ul>
+      
+        </footer>
+ 
+  </body>
+</html>
